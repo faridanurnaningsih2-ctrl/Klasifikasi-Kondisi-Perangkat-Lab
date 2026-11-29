@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sistem Klarifikasi Kondisi Perangkat Komputer Laboratorium
 
 Proyek Java berdasarkan dokumentasi kelompok pada halaman 11–21 file
@@ -34,3 +35,6 @@ berisi screenshot kode, bukan source code Java yang dapat disalin utuh.
 Karena itu, kerangka ini tidak mengklaim sebagai salinan persis kode asli.
 Pindahkan/isi implementasi asli dari komputer kelompok ke file kelas yang sesuai
 sebelum menjadikan proyek ini sebagai versi final.
+=======
+# Klasifikasi-Kondisi-Perangkat-Lab
+>>>>>>> 5bb050f8d5c277a1aac522b1316e7345fe9a703e
