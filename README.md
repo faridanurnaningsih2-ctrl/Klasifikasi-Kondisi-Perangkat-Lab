@@ -1,8 +1,7 @@
 <<<<<<< HEAD
 # Sistem Klarifikasi Kondisi Perangkat Komputer Laboratorium
 
-Proyek Java berdasarkan dokumentasi kelompok pada halaman 11–21 file
-**Kelompok_Lab Komputer rpl_LANJUTAN 3.pdf**.
+Proyek Java berdasarkan materi pertemuan 11 yaitu tentang Github dan Version Control.
 
 ## Gambaran fitur yang terlihat pada dokumentasi
 - Login petugas/admin
