@@ -29,8 +29,8 @@ Proyek Java berdasarkan materi pertemuan 11 yaitu tentang Github dan Version Con
 
 ## Catatan penting
 Folder ini adalah **kerangka proyek (starter)** yang disusun dari nama kelas,
-fitur, dan informasi yang terbaca pada screenshot halaman 11–21. File PDF
-berisi screenshot kode, bukan source code Java yang dapat disalin utuh.
+fitur, dan informasi yang terdapat pada tugas coding dan class diagram, 
+bukan source code Java yang dapat disalin utuh.
 Karena itu, kerangka ini tidak mengklaim sebagai salinan persis kode asli.
 Pindahkan/isi implementasi asli dari komputer kelompok ke file kelas yang sesuai
 sebelum menjadikan proyek ini sebagai versi final.
